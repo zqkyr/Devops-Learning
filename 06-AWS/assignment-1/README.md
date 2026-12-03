@@ -31,7 +31,7 @@
 - Full range: `10.0.0.0` to `10.0.255.255`.
 - Total: 65,536 addresses, not all available for instances.
 
-### Our subnet layout
+### subnet layout
 
 | Resource | CIDR | Full address range |
 |---|---|---|
